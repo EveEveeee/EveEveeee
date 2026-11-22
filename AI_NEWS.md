@@ -2,6 +2,16 @@
 
 以官方原文为主要来源，分别记录整理日期与事件日期。
 
+## 2026-11-22
+
+整理日期：**2026-11-22** · 关注 AI 产品、模型与工具动态。
+
+- **Hugging Face 开放编程智能体模型适配器与训练流程**（事件日期：2026-11-20）
+  为 Qwen3.8-27B 提供适配 Pi、Hermes 和 OpenCode 的 LoRA 权重，并公开合并适配器、任务数据和复现流程。开发者可据此针对自己的工具环境训练模型，评测收益限于已测试的任务与配置。 [查看Hugging Face原文](https://huggingface.co/blog/harness-adapters-at-scale)
+
+- **AWS 智能体目录加入域名验证与跨账号搜索**（事件日期：2026-11-20）
+  开发者可验证域名归属并关联智能体及 AI 工具。发布后的记录可由通过 AWS 身份验证的用户按语义或关键词检索，帮助确认服务来源。目前在 Agent Registry 已覆盖区域开放，暂不额外收费。 [查看AWS原文](https://aws.amazon.com/about-aws/whats-new/2026/11/agent-registry-naming-public-discovery/)
+
 ## 2026-11-21
 
 整理日期：**2026-11-21** · 关注 AI 产品、模型与工具动态。
