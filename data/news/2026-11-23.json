@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-11-23",
+  "items": [
+    {
+      "title": "memhub 0.2.5 加强智能体记忆的隐私与采集控制",
+      "summary": "支持排除带私有标记的整轮对话，并按项目目录控制采集和召回。DeepSeek Harness 已完成轮次的自动采集需手动开启，记忆工具返回增加条数与字数上限。",
+      "eventDate": "2026-11-22",
+      "sourceLabel": "memhub",
+      "url": "https://github.com/shibing624/memhub/releases/tag/v0.2.5"
+    },
+    {
+      "title": "Claude Code 2.1.330 新增内置图表工具",
+      "summary": "新增 easel 图表工具，可按用户请求或根据 MCP 指标结果绘图。面向 macOS、Linux 的 Pro、Max 及适用的 Team、Enterprise 账号，并支持企业管理控制台的组织登录。",
+      "eventDate": "2026-11-20",
+      "sourceLabel": "Anthropic",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+    },
+    {
+      "title": "Baseten 发布 bison-1 和 groundhog-1 决策模型",
+      "summary": "两款模型基于 Gemma 4，接受文字和图片，API 支持 128K token 上下文，面向分类、请求分流和规则评分等任务。可返回选项概率及类型化结果，官方提供 API 和可下载权重。",
+      "eventDate": "2026-11-20",
+      "sourceLabel": "Baseten",
+      "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/"
+    },
+    {
+      "title": "Google 为 Search 和 Gemini 新增杂货购物应用",
+      "summary": "美国用户可在 Search 和 Gemini 通过新接入的 Albertsons、Safeway、Shaw’s、Target 应用创建杂货订单并结账，相关功能正逐步推出。",
+      "eventDate": "2026-11-20",
+      "sourceLabel": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
+    }
+  ]
+}

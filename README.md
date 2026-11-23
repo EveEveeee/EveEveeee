@@ -55,13 +55,19 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-11-22** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-11-23** · 关注 AI 产品、模型与工具动态。
 
-- **Hugging Face 开放编程智能体模型适配器与训练流程**（事件日期：2026-11-20）
-  为 Qwen3.8-27B 提供适配 Pi、Hermes 和 OpenCode 的 LoRA 权重，并公开合并适配器、任务数据和复现流程。开发者可据此针对自己的工具环境训练模型，评测收益限于已测试的任务与配置。 [查看Hugging Face原文](https://huggingface.co/blog/harness-adapters-at-scale)
+- **memhub 0.2.5 加强智能体记忆的隐私与采集控制**（事件日期：2026-11-22）
+  支持排除带私有标记的整轮对话，并按项目目录控制采集和召回。DeepSeek Harness 已完成轮次的自动采集需手动开启，记忆工具返回增加条数与字数上限。 [查看memhub原文](https://github.com/shibing624/memhub/releases/tag/v0.2.5)
 
-- **AWS 智能体目录加入域名验证与跨账号搜索**（事件日期：2026-11-20）
-  开发者可验证域名归属并关联智能体及 AI 工具。发布后的记录可由通过 AWS 身份验证的用户按语义或关键词检索，帮助确认服务来源。目前在 Agent Registry 已覆盖区域开放，暂不额外收费。 [查看AWS原文](https://aws.amazon.com/about-aws/whats-new/2026/11/agent-registry-naming-public-discovery/)
+- **Claude Code 2.1.330 新增内置图表工具**（事件日期：2026-11-20）
+  新增 easel 图表工具，可按用户请求或根据 MCP 指标结果绘图。面向 macOS、Linux 的 Pro、Max 及适用的 Team、Enterprise 账号，并支持企业管理控制台的组织登录。 [查看Anthropic原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.330)
+
+- **Baseten 发布 bison-1 和 groundhog-1 决策模型**（事件日期：2026-11-20）
+  两款模型基于 Gemma 4，接受文字和图片，API 支持 128K token 上下文，面向分类、请求分流和规则评分等任务。可返回选项概率及类型化结果，官方提供 API 和可下载权重。 [查看Baseten原文](https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/)
+
+- **Google 为 Search 和 Gemini 新增杂货购物应用**（事件日期：2026-11-20）
+  美国用户可在 Search 和 Gemini 通过新接入的 Albertsons、Safeway、Shaw’s、Target 应用创建杂货订单并结账，相关功能正逐步推出。 [查看Google原文](https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->
