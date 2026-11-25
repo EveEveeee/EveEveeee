@@ -2,6 +2,25 @@
 
 以官方原文为主要来源，分别记录整理日期与事件日期。
 
+## 2026-11-25
+
+整理日期：**2026-11-25** · 关注 AI 产品、模型与工具动态。
+
+- **商汤发布 SenseNova U1.6，新增图像自修正**（事件日期：2026-11-24）
+  开放 SenseNova U1.6 模型权重，可在生成首稿后对照提示检查并修改文字问题。U1.6 Lite API 已接入小浣熊、Seko 等产品，并提供 ComfyUI 相关支持。 [查看商汤原文](https://sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152)
+
+- **OpenAI API 加入医疗专用模型配置**（事件日期：2026-11-24）
+  通过 Responses API 提供针对医疗场景优化的模型配置，启用网页搜索后可检索专用医疗索引并附引用。API 机构无需 ChatGPT 医疗版工作区；处理受保护健康信息仍须适用的 BAA 协议和配置。 [查看OpenAI原文](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api)
+
+- **Google Workspace 的 MCP 服务器和官方 CLI 正式可用**（事件日期：2026-11-24）
+  智能体可连接邮件、文档、表格、日历等八项服务，沿用用户权限并支持敏感操作人工确认。未来两周分批推出；Universal Search 及部分 Chat 工具仍为开发者预览。 [查看Google Workspace原文](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html)
+
+- **Google DeepMind 发布日常任务可靠性基准 HFE**（事件日期：2026-11-24）
+  在 Kaggle 上线，测试模型能否在问题轻微变化后持续答对。基准包含 544 条基础图文提示、覆盖 20 项能力，社区可在 12 月 15 日前提交模型仍会答错的日常问题。 [查看Google DeepMind原文](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)
+
+- **OpenAI 更新 chat-latest 对话模型快照**（事件日期：2026-11-24）
+  更新为付费 ChatGPT 当前使用的最新对话模型，支持文字、图片输入和文字输出，供开发者测试聊天改进。该别名会持续更新，官方建议生产应用使用 GPT-6.2 系列。 [查看OpenAI原文](https://developers.openai.com/api/docs/models/chat-latest)
+
 ## 2026-11-23
 
 整理日期：**2026-11-23** · 关注 AI 产品、模型与工具动态。

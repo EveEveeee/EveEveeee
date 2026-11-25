@@ -55,19 +55,22 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-11-23** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-11-25** · 关注 AI 产品、模型与工具动态。
 
-- **memhub 0.2.5 加强智能体记忆的隐私与采集控制**（事件日期：2026-11-22）
-  支持排除带私有标记的整轮对话，并按项目目录控制采集和召回。DeepSeek Harness 已完成轮次的自动采集需手动开启，记忆工具返回增加条数与字数上限。 [查看memhub原文](https://github.com/shibing624/memhub/releases/tag/v0.2.5)
+- **商汤发布 SenseNova U1.6，新增图像自修正**（事件日期：2026-11-24）
+  开放 SenseNova U1.6 模型权重，可在生成首稿后对照提示检查并修改文字问题。U1.6 Lite API 已接入小浣熊、Seko 等产品，并提供 ComfyUI 相关支持。 [查看商汤原文](https://sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152)
 
-- **Claude Code 2.1.330 新增内置图表工具**（事件日期：2026-11-20）
-  新增 easel 图表工具，可按用户请求或根据 MCP 指标结果绘图。面向 macOS、Linux 的 Pro、Max 及适用的 Team、Enterprise 账号，并支持企业管理控制台的组织登录。 [查看Anthropic原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.330)
+- **OpenAI API 加入医疗专用模型配置**（事件日期：2026-11-24）
+  通过 Responses API 提供针对医疗场景优化的模型配置，启用网页搜索后可检索专用医疗索引并附引用。API 机构无需 ChatGPT 医疗版工作区；处理受保护健康信息仍须适用的 BAA 协议和配置。 [查看OpenAI原文](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api)
 
-- **Baseten 发布 bison-1 和 groundhog-1 决策模型**（事件日期：2026-11-20）
-  两款模型基于 Gemma 4，接受文字和图片，API 支持 128K token 上下文，面向分类、请求分流和规则评分等任务。可返回选项概率及类型化结果，官方提供 API 和可下载权重。 [查看Baseten原文](https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/)
+- **Google Workspace 的 MCP 服务器和官方 CLI 正式可用**（事件日期：2026-11-24）
+  智能体可连接邮件、文档、表格、日历等八项服务，沿用用户权限并支持敏感操作人工确认。未来两周分批推出；Universal Search 及部分 Chat 工具仍为开发者预览。 [查看Google Workspace原文](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html)
 
-- **Google 为 Search 和 Gemini 新增杂货购物应用**（事件日期：2026-11-20）
-  美国用户可在 Search 和 Gemini 通过新接入的 Albertsons、Safeway、Shaw’s、Target 应用创建杂货订单并结账，相关功能正逐步推出。 [查看Google原文](https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/)
+- **Google DeepMind 发布日常任务可靠性基准 HFE**（事件日期：2026-11-24）
+  在 Kaggle 上线，测试模型能否在问题轻微变化后持续答对。基准包含 544 条基础图文提示、覆盖 20 项能力，社区可在 12 月 15 日前提交模型仍会答错的日常问题。 [查看Google DeepMind原文](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)
+
+- **OpenAI 更新 chat-latest 对话模型快照**（事件日期：2026-11-24）
+  更新为付费 ChatGPT 当前使用的最新对话模型，支持文字、图片输入和文字输出，供开发者测试聊天改进。该别名会持续更新，官方建议生产应用使用 GPT-6.2 系列。 [查看OpenAI原文](https://developers.openai.com/api/docs/models/chat-latest)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->
