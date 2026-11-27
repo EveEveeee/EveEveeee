@@ -55,22 +55,16 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-11-25** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-11-27** · 关注 AI 产品、模型与工具动态。
 
-- **商汤发布 SenseNova U1.6，新增图像自修正**（事件日期：2026-11-24）
-  开放 SenseNova U1.6 模型权重，可在生成首稿后对照提示检查并修改文字问题。U1.6 Lite API 已接入小浣熊、Seko 等产品，并提供 ComfyUI 相关支持。 [查看商汤原文](https://sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152)
+- **NVIDIA 为 Nemotron 3.5 Parse 公开训练数据与加速组件**（事件日期：2026-11-26）
+  新增图表、表格和多语言 OCR 三套合成训练数据，并提供文档微调流程及 DFlash2 推测解码组件，供开发者适配自己的文档类型。 [查看NVIDIA原文](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
 
-- **OpenAI API 加入医疗专用模型配置**（事件日期：2026-11-24）
-  通过 Responses API 提供针对医疗场景优化的模型配置，启用网页搜索后可检索专用医疗索引并附引用。API 机构无需 ChatGPT 医疗版工作区；处理受保护健康信息仍须适用的 BAA 协议和配置。 [查看OpenAI原文](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api)
+- **llama.cpp 发布 AMD 本地推理性能看板**（事件日期：2026-11-26）
+  可比较 Radeon 8060S 和 Radeon AI Pro R9700S 上不同模型、量化方式和构建版本的提示处理与生成速度，并查看上下文增长的影响。测试流程和结果公开。 [查看ggml-org原文](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
 
-- **Google Workspace 的 MCP 服务器和官方 CLI 正式可用**（事件日期：2026-11-24）
-  智能体可连接邮件、文档、表格、日历等八项服务，沿用用户权限并支持敏感操作人工确认。未来两周分批推出；Universal Search 及部分 Chat 工具仍为开发者预览。 [查看Google Workspace原文](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html)
-
-- **Google DeepMind 发布日常任务可靠性基准 HFE**（事件日期：2026-11-24）
-  在 Kaggle 上线，测试模型能否在问题轻微变化后持续答对。基准包含 544 条基础图文提示、覆盖 20 项能力，社区可在 12 月 15 日前提交模型仍会答错的日常问题。 [查看Google DeepMind原文](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)
-
-- **OpenAI 更新 chat-latest 对话模型快照**（事件日期：2026-11-24）
-  更新为付费 ChatGPT 当前使用的最新对话模型，支持文字、图片输入和文字输出，供开发者测试聊天改进。该别名会持续更新，官方建议生产应用使用 GPT-6.2 系列。 [查看OpenAI原文](https://developers.openai.com/api/docs/models/chat-latest)
+- **OpenAI 官方 SDK 更新支出通知与会话配置**（事件日期：2026-11-26）
+  Python 3.60.0 与 Node 7.65.0 支持配置组织或项目达到支出上限时的邮件通知，并更新会话引用的凭据库列表；同时补充响应压缩相关字段。 [查看OpenAI原文](https://github.com/openai/openai-python/releases/tag/v3.60.0)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->

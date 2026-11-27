@@ -2,6 +2,19 @@
 
 以官方原文为主要来源，分别记录整理日期与事件日期。
 
+## 2026-11-27
+
+整理日期：**2026-11-27** · 关注 AI 产品、模型与工具动态。
+
+- **NVIDIA 为 Nemotron 3.5 Parse 公开训练数据与加速组件**（事件日期：2026-11-26）
+  新增图表、表格和多语言 OCR 三套合成训练数据，并提供文档微调流程及 DFlash2 推测解码组件，供开发者适配自己的文档类型。 [查看NVIDIA原文](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
+
+- **llama.cpp 发布 AMD 本地推理性能看板**（事件日期：2026-11-26）
+  可比较 Radeon 8060S 和 Radeon AI Pro R9700S 上不同模型、量化方式和构建版本的提示处理与生成速度，并查看上下文增长的影响。测试流程和结果公开。 [查看ggml-org原文](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
+
+- **OpenAI 官方 SDK 更新支出通知与会话配置**（事件日期：2026-11-26）
+  Python 3.60.0 与 Node 7.65.0 支持配置组织或项目达到支出上限时的邮件通知，并更新会话引用的凭据库列表；同时补充响应压缩相关字段。 [查看OpenAI原文](https://github.com/openai/openai-python/releases/tag/v3.60.0)
+
 ## 2026-11-25
 
 整理日期：**2026-11-25** · 关注 AI 产品、模型与工具动态。
