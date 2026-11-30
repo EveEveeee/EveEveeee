@@ -55,16 +55,13 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-11-27** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-11-30** · 关注 AI 产品、模型与工具动态。
 
-- **NVIDIA 为 Nemotron 3.5 Parse 公开训练数据与加速组件**（事件日期：2026-11-26）
-  新增图表、表格和多语言 OCR 三套合成训练数据，并提供文档微调流程及 DFlash2 推测解码组件，供开发者适配自己的文档类型。 [查看NVIDIA原文](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
+- **Qwen Code 0.29.1 完善 PR 自动修复与工作区协作**（事件日期：2026-11-29）
+  PR 自动修复新增多轮审查、本地真实环境验证和 Web Shell 一键监控控件。会话可共享外部工作区并支持只读并发调度，工作树目录可通过 worktree.root 配置。 [查看QwenLM原文](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1)
 
-- **llama.cpp 发布 AMD 本地推理性能看板**（事件日期：2026-11-26）
-  可比较 Radeon 8060S 和 Radeon AI Pro R9700S 上不同模型、量化方式和构建版本的提示处理与生成速度，并查看上下文增长的影响。测试流程和结果公开。 [查看ggml-org原文](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
-
-- **OpenAI 官方 SDK 更新支出通知与会话配置**（事件日期：2026-11-26）
-  Python 3.60.0 与 Node 7.65.0 支持配置组织或项目达到支出上限时的邮件通知，并更新会话引用的凭据库列表；同时补充响应压缩相关字段。 [查看OpenAI原文](https://github.com/openai/openai-python/releases/tag/v3.60.0)
+- **OpenHands 1.47.0 加强本地服务防护与费用展示**（事件日期：2026-11-29）
+  修复本地回环服务的 DNS 重绑定及跨站 WebSocket 防护问题，并隔离损坏的历史会话。费用面板按模型拆分估算成本，并提示其可能与供应商账单存在差异。 [查看OpenHands原文](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->

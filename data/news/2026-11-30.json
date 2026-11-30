@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-11-30",
+  "items": [
+    {
+      "title": "Qwen Code 0.29.1 完善 PR 自动修复与工作区协作",
+      "summary": "PR 自动修复新增多轮审查、本地真实环境验证和 Web Shell 一键监控控件。会话可共享外部工作区并支持只读并发调度，工作树目录可通过 worktree.root 配置。",
+      "eventDate": "2026-11-29",
+      "sourceLabel": "QwenLM",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1"
+    },
+    {
+      "title": "OpenHands 1.47.0 加强本地服务防护与费用展示",
+      "summary": "修复本地回环服务的 DNS 重绑定及跨站 WebSocket 防护问题，并隔离损坏的历史会话。费用面板按模型拆分估算成本，并提示其可能与供应商账单存在差异。",
+      "eventDate": "2026-11-29",
+      "sourceLabel": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0"
+    }
+  ]
+}
