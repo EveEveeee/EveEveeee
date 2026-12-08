@@ -55,13 +55,16 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-11-30** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-12-08** · 关注 AI 产品、模型与工具动态。
 
-- **Qwen Code 0.29.1 完善 PR 自动修复与工作区协作**（事件日期：2026-11-29）
-  PR 自动修复新增多轮审查、本地真实环境验证和 Web Shell 一键监控控件。会话可共享外部工作区并支持只读并发调度，工作树目录可通过 worktree.root 配置。 [查看QwenLM原文](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1)
+- **Cohere 推出 Transcribe 2 与 Nano 开源语音模型**（事件日期：2026-12-07）
+  两款 Apache 2.0 权重模型覆盖 14 种语言，Nano 版为 4.5 亿参数。新版提供自动语言识别、逐词时间戳和逐字或清理式转写模式，可本地部署或用于云端服务。 [查看Cohere原文](https://cohere.com/blog/transcribe-2)
 
-- **OpenHands 1.47.0 加强本地服务防护与费用展示**（事件日期：2026-11-29）
-  修复本地回环服务的 DNS 重绑定及跨站 WebSocket 防护问题，并隔离损坏的历史会话。费用面板按模型拆分估算成本，并提示其可能与供应商账单存在差异。 [查看OpenHands原文](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
+- **AWS 开源 Quick 智能体运行时层**（事件日期：2026-12-07）
+  AWS 将 Quick 的 agentic OS 作为 Strands Agents 与 AI Functions 的开源组件发布。确定性协调器负责调度任务，持久化会话与事件记录支持长任务在用户关闭窗口后继续，并在工作节点异常时恢复。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/)
+
+- **SageMaker Studio 可直接管理 HyperPod 训练与部署**（事件日期：2026-12-07）
+  面向 EKS 编排的 HyperPod 集群，Studio 新增 PyTorch 与 Ray 训练任务提交、模型部署，以及同页查看指标、日志和 Kubernetes 事件的能力，减少在控制台与命令行之间切换。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->

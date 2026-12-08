@@ -2,6 +2,19 @@
 
 以官方原文为主要来源，分别记录整理日期与事件日期。
 
+## 2026-12-08
+
+整理日期：**2026-12-08** · 关注 AI 产品、模型与工具动态。
+
+- **Cohere 推出 Transcribe 2 与 Nano 开源语音模型**（事件日期：2026-12-07）
+  两款 Apache 2.0 权重模型覆盖 14 种语言，Nano 版为 4.5 亿参数。新版提供自动语言识别、逐词时间戳和逐字或清理式转写模式，可本地部署或用于云端服务。 [查看Cohere原文](https://cohere.com/blog/transcribe-2)
+
+- **AWS 开源 Quick 智能体运行时层**（事件日期：2026-12-07）
+  AWS 将 Quick 的 agentic OS 作为 Strands Agents 与 AI Functions 的开源组件发布。确定性协调器负责调度任务，持久化会话与事件记录支持长任务在用户关闭窗口后继续，并在工作节点异常时恢复。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/)
+
+- **SageMaker Studio 可直接管理 HyperPod 训练与部署**（事件日期：2026-12-07）
+  面向 EKS 编排的 HyperPod 集群，Studio 新增 PyTorch 与 Ray 训练任务提交、模型部署，以及同页查看指标、日志和 Kubernetes 事件的能力，减少在控制台与命令行之间切换。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio)
+
 ## 2026-11-30
 
 整理日期：**2026-11-30** · 关注 AI 产品、模型与工具动态。
