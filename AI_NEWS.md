@@ -2,6 +2,16 @@
 
 以官方原文为主要来源，分别记录整理日期与事件日期。
 
+## 2026-12-09
+
+整理日期：**2026-12-09** · 关注 AI 产品、模型与工具动态。
+
+- **OpenAI 用 Codex 协助排查影响 Exchange 与 SharePoint 的 .NET 漏洞**（事件日期：2026-12-08）
+  OpenAI、Searchlight Cyber 与微软协作调查 NemesIIS 漏洞，使用 Codex 分析 Exchange 和 SharePoint 二进制文件、确认受影响范围，并测试临时防护。OpenAI 表示已通知 CISA，建议组织尽快检查并应用微软安全更新。 [查看OpenAI原文](https://openai.com/index/vulnerability-response-with-ai/)
+
+- **Millennium 与 OpenAI 达成多年合作，扩大 ChatGPT 与 Codex 使用**（事件日期：2026-12-08）
+  全球另类投资机构 Millennium 将在多年协议下扩大员工使用 ChatGPT、Codex 及 OpenAI 专家支持。双方应用 AI 工程师将与其技术及业务团队合作，探索模型在研究、分析等复杂工作流中的应用。 [查看OpenAI原文](https://openai.com/index/millennium-expands-openai-access/)
+
 ## 2026-12-08
 
 整理日期：**2026-12-08** · 关注 AI 产品、模型与工具动态。

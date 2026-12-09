@@ -55,16 +55,13 @@
 <!-- ai-news:start -->
 ## 📰 每日 AI 资讯
 
-整理日期：**2026-12-08** · 关注 AI 产品、模型与工具动态。
+整理日期：**2026-12-09** · 关注 AI 产品、模型与工具动态。
 
-- **Cohere 推出 Transcribe 2 与 Nano 开源语音模型**（事件日期：2026-12-07）
-  两款 Apache 2.0 权重模型覆盖 14 种语言，Nano 版为 4.5 亿参数。新版提供自动语言识别、逐词时间戳和逐字或清理式转写模式，可本地部署或用于云端服务。 [查看Cohere原文](https://cohere.com/blog/transcribe-2)
+- **OpenAI 用 Codex 协助排查影响 Exchange 与 SharePoint 的 .NET 漏洞**（事件日期：2026-12-08）
+  OpenAI、Searchlight Cyber 与微软协作调查 NemesIIS 漏洞，使用 Codex 分析 Exchange 和 SharePoint 二进制文件、确认受影响范围，并测试临时防护。OpenAI 表示已通知 CISA，建议组织尽快检查并应用微软安全更新。 [查看OpenAI原文](https://openai.com/index/vulnerability-response-with-ai/)
 
-- **AWS 开源 Quick 智能体运行时层**（事件日期：2026-12-07）
-  AWS 将 Quick 的 agentic OS 作为 Strands Agents 与 AI Functions 的开源组件发布。确定性协调器负责调度任务，持久化会话与事件记录支持长任务在用户关闭窗口后继续，并在工作节点异常时恢复。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/)
-
-- **SageMaker Studio 可直接管理 HyperPod 训练与部署**（事件日期：2026-12-07）
-  面向 EKS 编排的 HyperPod 集群，Studio 新增 PyTorch 与 Ray 训练任务提交、模型部署，以及同页查看指标、日志和 Kubernetes 事件的能力，减少在控制台与命令行之间切换。 [查看AWS原文](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio)
+- **Millennium 与 OpenAI 达成多年合作，扩大 ChatGPT 与 Codex 使用**（事件日期：2026-12-08）
+  全球另类投资机构 Millennium 将在多年协议下扩大员工使用 ChatGPT、Codex 及 OpenAI 专家支持。双方应用 AI 工程师将与其技术及业务团队合作，探索模型在研究、分析等复杂工作流中的应用。 [查看OpenAI原文](https://openai.com/index/millennium-expands-openai-access/)
 
 [查看资讯归档 →](AI_NEWS.md) · [个人网站资讯栏目 →](https://wangyangjuan.surge.sh/#news)
 <!-- ai-news:end -->

@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-12-09",
+  "items": [
+    {
+      "title": "OpenAI 用 Codex 协助排查影响 Exchange 与 SharePoint 的 .NET 漏洞",
+      "summary": "OpenAI、Searchlight Cyber 与微软协作调查 NemesIIS 漏洞，使用 Codex 分析 Exchange 和 SharePoint 二进制文件、确认受影响范围，并测试临时防护。OpenAI 表示已通知 CISA，建议组织尽快检查并应用微软安全更新。",
+      "eventDate": "2026-12-08",
+      "sourceLabel": "OpenAI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+      "title": "Millennium 与 OpenAI 达成多年合作，扩大 ChatGPT 与 Codex 使用",
+      "summary": "全球另类投资机构 Millennium 将在多年协议下扩大员工使用 ChatGPT、Codex 及 OpenAI 专家支持。双方应用 AI 工程师将与其技术及业务团队合作，探索模型在研究、分析等复杂工作流中的应用。",
+      "eventDate": "2026-12-08",
+      "sourceLabel": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access/"
+    }
+  ]
+}
